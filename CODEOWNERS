@@ -1,0 +1,7 @@
+# 기본 코드 리뷰 담당자
+* @jiwoong0108
+
+# WAF와 보안 정책 변경은 저장소 소유자 리뷰 필요
+/app/ @jiwoong0108
+/tests/ @jiwoong0108
+/.github/ @jiwoong0108
